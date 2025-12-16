@@ -1,6 +1,6 @@
-# svnMirror
+# SvnMirror
 
-`svnMirror` is a lightweight C++ utility that **automatically mirrors a local SVN working copy with its remote repository**, keeping directory structures in sync by adding and removing paths as needed.
+`SvnMirror` is a lightweight C++ utility that **automatically mirrors a local SVN working copy with its remote repository**, keeping directory structures in sync by adding and removing paths as needed.
 
 It is designed for environments where **the local filesystem is the source of truth**, and the SVN repository must reflect it exactly.
 
